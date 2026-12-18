@@ -5,6 +5,8 @@ Please translate the following text into my current language:
 
 # On the road to security
 
+> **⚠ Legal notice.** Use these instructions and scripts only on systems you own, or that you have written permission to test. Testing someone else's system without permission may be a criminal offence. Everything here is provided "as is", without warranty of any kind. To the extent permitted by law, the publisher, Marc Gandar, accepts no liability for any damage resulting from its use. This is not a security audit and not professional advice. You are responsible for complying with the laws that apply to you.
+
 Good practices you can copy: we apply them to our own product (Qovi), we publish how, and you can reuse, test and improve them on your own systems.
 
 > Work in progress. A chapter is published when CHANGELOG.md says so.
@@ -23,8 +25,6 @@ Good practices you can copy: we apply them to our own product (Qovi), we publish
 ## Contribute
 
 Use the issue forms: share an experience, propose a test, report an error. Read [CONTRIBUTING.md](CONTRIBUTING.md), and [AI_GUIDE.md](AI_GUIDE.md) if an AI helps you. AI agents read [AGENTS.md](AGENTS.md). Security problems: [SECURITY.md](SECURITY.md), never in an issue.
-
-Read [DISCLAIMER.md](DISCLAIMER.md) before running any test.
 
 ## Licences
 
