@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: CC-BY-4.0
+name: Report an error
+description: Something wrong or unclear in a chapter.
+labels: ["error"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter
+      placeholder: "01-post-quantum"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What is wrong, and what it should say
+      description: "No secrets, no real hostnames or addresses, no personal data."
+    validations:
+      required: true
+  - type: input
+    id: ai
+    attributes:
+      label: Which AI helped, if any
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: "I ran it only on systems I own or am allowed to test."
+          required: true
+        - label: "I share this under CC-BY-4.0 (text) and MIT (code)."
+          required: true

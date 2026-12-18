@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: CC-BY-4.0
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/qovi-open/on-the-road-to-security/blob/main/SECURITY.md
+    about: Never in an issue. Write to security@qovi.ch.
