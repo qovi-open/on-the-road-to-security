@@ -15,9 +15,9 @@ Good practices you can copy: we apply them to our own product (Qovi), we publish
 |---|---|---|
 | 0 | [How we work: copy-paste, not agent](00-how-we-work/) | published |
 | 1 | [On the road to post-quantum](01-post-quantum/) | published |
-| 2 | [On the road to protecting yourself from identity theft](02-protect-yourself/) | in preparation |
+| 2 | [On the road to protecting yourself from identity theft](02-protect-yourself/) | published |
 | 3 | [On the road to testing as a pair: the human and the AI](03-human-ai-testing/) | published |
-| 4 | [On the road to cross-testing: handing your tests to another AI](04-cross-ai-testing/) | in preparation |
+| 4 | [On the road to cross-testing: handing your tests to another AI](04-cross-ai-testing/) | published |
 | 5 | [On the road to quality: an approach inspired by ISO 9001](05-quality-iso9001/) | your turn |
 
 ## Contribute
