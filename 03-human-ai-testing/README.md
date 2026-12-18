@@ -126,6 +126,8 @@ Share your experience in `experiences/` or through the "Share an experience" for
 
 ## Appendices (files in this folder)
 
+Coming soon: these files are under review.
+
 - `pastille.js` — the badge (example code, permissive licence);
 - `wait-example.md` — the AI side: waiting for the answer in short calls;
 - `TEST-LIST-TEMPLATE.md` — test list template;

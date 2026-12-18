@@ -9,18 +9,16 @@ Please translate the following text into my current language:
 
 Good practices you can copy: we apply them to our own product (Qovi), we publish how, and you can reuse, test and improve them on your own systems.
 
-> Work in progress. A chapter is published when CHANGELOG.md says so.
-
 ## The road
 
 | # | Chapter | Status |
 |---|---|---|
-| 0 | [How we work: copy-paste, not agent](00-how-we-work/) | in preparation |
-| 1 | [Post-quantum](01-post-quantum/) | in preparation |
-| 2 | [Protect yourself](02-protect-yourself/) | your turn |
-| 3 | [Verified code](03-verified-code/) | your turn |
-| 4 | [Human-AI testing](04-human-ai-testing/) | in preparation |
-| 5 | [Quality: an approach inspired by ISO 9001](05-quality-iso9001/) | your turn |
+| 0 | [How we work: copy-paste, not agent](00-how-we-work/) | published |
+| 1 | [On the road to post-quantum](01-post-quantum/) | published |
+| 2 | [On the road to protecting yourself from identity theft](02-protect-yourself/) | in preparation |
+| 3 | [On the road to testing as a pair: the human and the AI](03-human-ai-testing/) | published |
+| 4 | [On the road to cross-testing: handing your tests to another AI](04-cross-ai-testing/) | in preparation |
+| 5 | [On the road to quality: an approach inspired by ISO 9001](05-quality-iso9001/) | your turn |
 
 ## Contribute
 
