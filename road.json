@@ -1,0 +1,35 @@
+{
+  "now": "01-post-quantum",
+  "chapters": [
+    {
+      "dir": "00-how-we-work",
+      "title": "How we work: copy-paste, not agent",
+      "status": "in preparation"
+    },
+    {
+      "dir": "01-post-quantum",
+      "title": "On the road to post-quantum",
+      "status": "in preparation"
+    },
+    {
+      "dir": "02-protect-yourself",
+      "title": "Protect yourself: users and developers",
+      "status": "your turn"
+    },
+    {
+      "dir": "03-verified-code",
+      "title": "Verified code: tests you can give to an AI",
+      "status": "your turn"
+    },
+    {
+      "dir": "04-human-ai-testing",
+      "title": "On the road to testing together: the human and the AI",
+      "status": "in preparation"
+    },
+    {
+      "dir": "05-quality-iso9001",
+      "title": "Quality: an approach inspired by ISO 9001",
+      "status": "your turn"
+    }
+  ]
+}
